@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "filename": "01_before_after_care_pathway.jpg",
+    "title": "Before vs. After: Obstetric Ultrasound Screening in Assam (NESFIC-D-24)",
+    "prompt": "A visionary 16:9 widescreen technological architectural infographic on a clean white and light-gray blueprint grid background illustrating BEFORE VS. AFTER: OBSTETRIC ULTRASOUND SCREENING IN ASSAM (NESFIC-D-24). The header features bold dark navy typography: MATRISONO AI: TRANSFORMING MATERNAL ULTRASOUND ACCESS IN ASSAM with subtitle From Fragmented District Referrals to Point-of-Care PHC/CHC Screening & <4h Tele-Review. Split into two clean horizontal tracks: Top track (Rose/Amber border): CURRENT WORKFLOW (High Travel & Late Detection) showing Pregnant Woman in Tea Garden/Char Area -> 30-60 km Travel to District Hospital -> Long Queues & Out-of-Pocket Expense -> Late Detection of High-Risk Pregnancy. Bottom track (Emerald/Teal border): MATRISONO AI WORKFLOW (Point-of-Care + Tele-Review) showing Same-Day Scan at Local PHC/CHC -> AI Standard-Plane Quality Gate & Hadlock Biometry -> Hub OB-GYN Tele-Sign-Off (<4 hrs) -> Early FRU Referral & JANANI Sync. Includes metric badges: >=2 Scans/Pregnancy, 100% PC-PNDT Locked, 2.3h Median TAT. Clean 2D flat vector aesthetic, deep navy, teal, emerald green, and amber accents, ultra-sharp typography."
+  },
+  {
+    "id": 2,
+    "filename": "02_24week_roadmap_gantt.jpg",
+    "title": "24-Week Development & 10-PHC/CHC Pilot Readiness Roadmap",
+    "prompt": "A structured 16:9 widescreen technological project roadmap infographic on a clean white and light-gray blueprint grid background illustrating 24-WEEK DEVELOPMENT & 10-PHC/CHC PILOT READINESS ROADMAP (NESFIC-D-24). The header displays bold dark navy typography: 24-WEEK EXECUTION & VALIDATION ROADMAP with subtitle From Discovery & PC-PNDT Governance to Live 10-PHC/CHC Pilot in Assam. Show a crisp horizontal Gantt timeline across Weeks 1 to 24 with 5 color-coded phase bars and milestone diamonds: Phase 1 (W1-W4, Teal): Discovery, JANANI Schema & IEC/PC-PNDT Approval [M1]; Phase 2 (W5-W10, Cyan): Offline-First PWA & Tele-Review Queue MVP [M2]; Phase 3 (W11-W16, Royal Blue): AI Standard-Plane Quality Gate & Hadlock Biometry [M3]; Phase 4 (W17-W20, Amber): Retrospective Concordance, VAPT & 20-Operator Training [M4]; Phase 5 (W21-W24, Emerald Green): 10-PHC/CHC Two-District Pilot Go-Live [M5]. Clean 2D flat vector aesthetic, crisp gridlines, professional technical typography."
+  },
+  {
+    "id": 3,
+    "filename": "03_assam_hub_spoke_map.jpg",
+    "title": "NHM Assam Pilot Deployment: 10 PHCs/CHCs Across 2 Districts",
+    "prompt": "A 16:9 widescreen technological network topology infographic on a clean white and light-gray blueprint grid background illustrating ASSAM TWO-DISTRICT HUB-AND-SPOKE PILOT TOPOLOGY (NESFIC-D-24). Header in bold dark navy typography: NHM ASSAM PILOT DEPLOYMENT: 10 PHCs/CHCs ACROSS 2 DISTRICTS with subtitle Hub-and-Spoke Tele-Obstetric Ultrasound Network (Kamrup Rural & Barpeta). Left panel (Kamrup Rural): Central Hub GMCH / Kamrup Rural OB-GYN Hub connected via glowing teal data links to 5 spoke facility cards: Boko CHC, Chhaygaon PHC, Palashbari CHC, Hajo PHC, Rangia CHC. Right panel (Barpeta): Central Hub FAAMC / Barpeta Specialist Hub connected to 5 spoke facility cards: Mandia PHC, Chenga CHC, Sarthebari PHC, Pathsala CHC, Kalgachia PHC. Bottom metric bar: 10 Pilot Facilities | 2 Specialist Hubs | >=2 Scans Target | 100% PC-PNDT Audit. Clean 2D flat vector aesthetic, deep navy, teal, cyan, and emerald accents, ultra-sharp typography."
+  },
+  {
+    "id": 4,
+    "filename": "04_system_architecture_tele_ultrasound.jpg",
+    "title": "MatriSono AI: Edge-to-Hub Technical Architecture",
+    "prompt": "A futuristic, ultra-clean 16:9 widescreen technological system architecture infographic on a clean white and light-gray blueprint grid background illustrating MATRISONO AI END-TO-END TELE-ULTRASOUND ARCHITECTURE (NESFIC-D-24). Header in bold dark navy typography: MATRISONO AI: EDGE-TO-HUB TECHNICAL ARCHITECTURE with subtitle Offline-Resilient Point-of-Care Screening, AI Triage & PC-PNDT Governance. Four connected architectural pillar cards from left to right: 1) PHC/CHC Edge Layer (Portable POCUS Probe, Offline-First React PWA, IndexedDB Queue); 2) On-Device AI Engine (ONNX/TFLite Plane Quality Gate, Caliper Segmentation, Hadlock-IV & Robinson Rules); 3) MeitY-Empanelled Tele-Cloud (TLS 1.3 / AES-256, Prioritized OB-GYN Review Queue, SHA-256 Audit Ledger); 4) NHM & JANANI Integration (HL7 FHIR / REST Adapter, MCP Printable Report, FRU Referral Alerts). Clean 2D flat vector aesthetic, royal blue, cyan, teal, and emerald green accents, crisp technical typography."
+  },
+  {
+    "id": 5,
+    "filename": "05_ai_quality_gate_comparison.jpg",
+    "title": "AI Standard-Plane Quality Gate: Accepted vs. Rejected Frames",
+    "prompt": "A diagnostic 16:9 widescreen AI comparison infographic on a clean white and light-gray blueprint grid background illustrating AI STANDARD-PLANE QUALITY GATE: REAL-TIME PERIPHERAL ACQUISITION GUIDANCE. Header in bold dark navy typography: AI STANDARD-PLANE QUALITY GATE: ACCEPTED VS. REJECTED FRAMES with subtitle Automated Pre-Upload Verification Eliminating Unusable Rural Scans. Two side-by-side comparison panels: Left panel (Emerald Green border): ACCEPTED TRANSTHALAMIC PLANE (92% — PASS) showing a clean stylized B-mode ultrasound head cross-section with crisp midline falx, symmetric thalami, and glowing cyan BPD/HC caliper lines, badge Routed to Hub Queue. Right panel (Amber/Rose border): REJECTED OBLIQUE PLANE (54% — RE-ACQUIRE) showing an off-axis blurry ultrasound frame with warning icon and operator prompt Tilt Probe 15 deg — Falx Not Visualized, badge Blocked Pre-Upload. Clean 2D flat vector aesthetic, dark navy, emerald, cyan, and amber accents, ultra-sharp typography."
+  },
+  {
+    "id": 6,
+    "filename": "06_pcpndt_3layer_guardrail_and_impact.jpg",
+    "title": "Three-Layer PC-PNDT Guardrail & Projected Pilot Impact",
+    "prompt": "An authoritative 16:9 widescreen regulatory & impact infographic on a clean white and light-gray blueprint grid background illustrating PC-PNDT ACT 1994 ZERO-SEX-LEAKAGE ARCHITECTURE & PILOT IMPACT. Header in bold dark navy typography: THREE-LAYER PC-PNDT GUARDRAIL & PROJECTED PILOT IMPACT with subtitle Compliance by Design + Measurable Maternal Screening Gains in Assam. Top half shows 3 interlocking emerald-green security shield cards: Layer 1 UI & Form-F Lock (Zero Sex Fields), Layer 2 AI Genital-Plane Exclusion, Layer 3 SHA-256 Hash-Chained Audit Trail. Bottom half shows two crisp horizontal benchmark bars: >=2-Scan Coverage: 34% Baseline -> 82% Target and Report Turnaround: 7-14 Days Referral -> 2.3 hrs Tele-Review. Clean 2D flat vector aesthetic, deep navy, emerald green, teal, and gold accents, crisp technical typography."
+  }
+]
