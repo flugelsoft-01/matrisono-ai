@@ -1,0 +1,10 @@
+{
+  "name": "matrisono-ai-nesfic-d24-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app ci && npm --prefix app run build",
+    "deploy": "npm run build && npx wrangler deploy"
+  }
+}
