@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "npm --prefix app run dev",
-    "build": "npm --prefix app ci && npm --prefix app run build",
+    "build": "npm --prefix app ci && npm --prefix app run build && rm -rf dist && cp -R app/dist dist",
     "deploy": "npm run build && npx wrangler deploy"
   }
 }
