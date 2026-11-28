@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { ShieldCheck, Stethoscope, UserCheck, BarChart3, Lock, BookOpen } from 'lucide-react';
+import { ShieldCheck, Stethoscope, UserCheck, BarChart3, Lock, BookOpen, Cpu } from 'lucide-react';
 import { AuditLogEntry, UltrasoundCase, UserRole } from './types';
 import { FACILITY_METRICS, INITIAL_AUDIT_LOGS, INITIAL_CASES } from './data/mockData';
 import { OperatorWorkspace } from './components/OperatorWorkspace';
 import { SpecialistWorkspace } from './components/SpecialistWorkspace';
 import { AdminDashboard } from './components/AdminDashboard';
+import { HardwareCostPage } from './components/HardwareCostPage';
 import { ReportModal } from './components/ReportModal';
 import { TutorialModal } from './components/TutorialModal';
 
@@ -121,6 +122,15 @@ export function App() {
                 <BarChart3 className="w-3.5 h-3.5" />
                 NHM Pilot & Audit
               </button>
+              <button
+                onClick={() => setRole('hardware')}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                  role === 'hardware' ? 'bg-teal-500 text-slate-950' : 'text-slate-300 hover:text-white'
+                }`}
+              >
+                <Cpu className="w-3.5 h-3.5" />
+                Devices & Cost
+              </button>
             </div>
 
             <button
@@ -180,6 +190,7 @@ export function App() {
         {role === 'admin' && (
           <AdminDashboard facilities={FACILITY_METRICS} auditLogs={auditLogs} />
         )}
+        {role === 'hardware' && <HardwareCostPage />}
       </main>
 
       <footer className="bg-slate-900 text-slate-300 border-t border-slate-800 mt-10">

@@ -1,4 +1,4 @@
-export type UserRole = 'operator' | 'specialist' | 'admin';
+export type UserRole = 'operator' | 'specialist' | 'admin' | 'hardware';
 
 export type ScanWindow = 'Early (8-13w)' | 'Anomaly (18-22w)' | 'Late (32-36w)';
 

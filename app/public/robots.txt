@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matrisono.flugelsoft.com/sitemap.xml
